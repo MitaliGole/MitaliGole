@@ -15,15 +15,15 @@ Passionate about building intelligent applications, scalable web solutions, and 
 
 ## 👩‍💻 About Me
 
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering (AI/ML)** at **Parul University, Vadodara**
-- 💡 Interested in **Artificial Intelligence, Machine Learning, Full-Stack Development, and Automation**
-- 🌱 Currently exploring **FastAPI, React, TypeScript, Blockchain, and Advanced Machine Learning concepts**
-- 🚀 Developed projects including:
+-  Pursuing **B.Tech in Computer Science & Engineering (AI/ML)** at **Parul University, Vadodara**
+-  Interested in **Artificial Intelligence, Machine Learning, Full-Stack Development, and Automation**
+-  Currently exploring **FastAPI, React, TypeScript, Blockchain, and Advanced Machine Learning concepts**
+-  Developed projects including:
   - **VibeWave** – AI-powered mood-based music recommendation platform
   - **SafeEdge** – Intelligent safety and monitoring system
   - **Blockchain-Based Timetable Clash Detection System**
-- 🏆 Actively participating in **hackathons, coding competitions, and open-source initiatives**
-- 📚 Committed to continuous learning and improving software development and problem-solving skills
+-  Actively participating in **hackathons, coding competitions, and open-source initiatives**
+-  Committed to continuous learning and improving software development and problem-solving skills
 
 ---
 
@@ -53,7 +53,7 @@ Passionate about building intelligent applications, scalable web solutions, and 
 
 ---
 
-## ⚡ Technology Stack
+##  Technology Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nodejs,flask,git,github,vscode" />
@@ -70,7 +70,7 @@ Passionate about building intelligent applications, scalable web solutions, and 
 
 ---
 
-## 🔥 Contribution Streak
+##  Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" />
