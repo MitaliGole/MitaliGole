@@ -4,18 +4,18 @@
 
 I like building things that combine machine learning with full-stack development.
 
-## 🔭 Currently building
+##  Currently building
 
 **Agentic RAG Chatbot**: a full-stack chatbot that answers questions from college notes and company documents, built with LangGraph, guardrails and Ragas evaluation, using free models and APIs.
 
-## 🚀 Projects
+##  Projects
 
 - **SafeEdge**: a vehicle cybersecurity dashboard built for the Tata Technologies InnoVent-27 Hackathon. It uses Random Forest and Isolation Forest models, with model explainability and predictive maintenance panels. *FastAPI · JavaScript · Chart.js*
 - **ChurnLens**: customer churn analysis and prediction.
 - **AI Email Automation System**: automates email workflows using AI.
 - **Timetable Clash Detector**: finds scheduling conflicts in timetables.
 
-## 🛠️ Tech stack
+##  Tech stack
 
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)  ![C](https://img.shields.io/badge/C-1572B6?style=flat) ![HTML](https://img.shields.io/badge/HTML-1572B6?style=flat) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat
