@@ -18,7 +18,7 @@ I like building things that combine machine learning with full-stack development
 ## 🛠️ Tech stack
 
 **Languages**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Prolog](https://img.shields.io/badge/Prolog-E61B23?style=flat) ![C](https://img.shields.io/badge/C-1572B6?style=flat) ![HTML](https://img.shields.io/badge/HTML-1572B6?style=flat) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)  ![C](https://img.shields.io/badge/C-1572B6?style=flat) ![HTML](https://img.shields.io/badge/HTML-1572B6?style=flat) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat
 
 **AI / ML**<br>
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white) ![Ragas](https://img.shields.io/badge/Ragas-6A5ACD?style=flat) ![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-6A5ACD?style=flat) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-6A5ACD?style=flat) ![Deep Learning](https://img.shields.io/badge/Deep_Learning-6A5ACD?style=flat)
@@ -49,4 +49,4 @@ I like building things that combine machine learning with full-stack development
 
 ## 📫 Connect with me
 
-[LinkedIn](https://linkedin.com/in/YOUR-USERNAME) · [Email](mailto:mitaligole02@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mitali-gole-459805345) · [Email](mailto:mitaligole02@gmail.com)
